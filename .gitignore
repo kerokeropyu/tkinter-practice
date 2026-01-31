@@ -1,12 +1,19 @@
 # Python
-*.pyc
-*.pyo
-*.pyd
 __pycache__/
+*.py[cod]
+*$py.class
 
 # Virtual environment
 venv/
 .env/
+.venv/
+env/
+ENV/
+
+# PyInstaller / ビルド成果物
+build/
+dist/
+*.spec
 
 # IDE or Editor settings
 .vscode/
@@ -21,6 +28,7 @@ config.json
 
 # Logs
 logs/
+*.log
 
 # Output files
 json/
